@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Facebook Mode Bersih</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo-badge">FB</div>
+        <div>
+          <h1>Mode Bersih</h1>
+          <p class="subtitle">Fokus tanpa gangguan · v1.1.0</p>
+        </div>
+      </div>
+      <label class="switch master-switch" title="Aktifkan/Matikan Mode Bersih">
+        <input type="checkbox" id="enabled" />
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <div class="stats-bar" id="statsBar">
+      <span>Elemen dibersihkan di halaman ini:</span>
+      <strong id="hiddenCount">0</strong>
+    </div>
+
+    <main class="options" id="optionsList">
+      <div class="option-item">
+        <div class="option-text">
+          <span class="option-title">Hanya Video Saja (Reels/Watch)</span>
+          <span class="option-desc">Hapus caption, profil, tombol &amp; kolom komentar</span>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="cleanVideoOnly" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="option-item">
+        <div class="option-text">
+          <span class="option-title">Iklan &amp; Bersponsor</span>
+          <span class="option-desc">Sembunyikan postingan iklan di feed</span>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="hideSponsored" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="option-item">
+        <div class="option-text">
+          <span class="option-title">Reels &amp; Video Pendek</span>
+          <span class="option-desc">Sembunyikan blok dan menu Reels</span>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="hideReels" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="option-item">
+        <div class="option-text">
+          <span class="option-title">Stories</span>
+          <span class="option-desc">Sembunyikan deretan Stories di atas</span>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="hideStories" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="option-item">
+        <div class="option-text">
+          <span class="option-title">Saran Teman &amp; Grup</span>
+          <span class="option-desc">Sembunyikan "Disarankan untuk Anda"</span>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="hideSuggestions" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="option-item">
+        <div class="option-text">
+          <span class="option-title">Sidebar Kanan</span>
+          <span class="option-desc">Sembunyikan daftar kontak &amp; iklan kanan</span>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="hideRightSidebar" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="option-item">
+        <div class="option-text">
+          <span class="option-title">Sidebar Kiri</span>
+          <span class="option-desc">Sembunyikan menu pintasan kiri</span>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="hideLeftSidebar" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="option-item">
+        <div class="option-text">
+          <span class="option-title">Feed Tengah (Fokus)</span>
+          <span class="option-desc">Posisikan feed utama di tengah layar</span>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="centerFeed" />
+          <span class="slider"></span>
+        </label>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <button id="resetBtn" class="reset-btn" type="button">Reset Default</button>
+      <span class="status-msg" id="statusMsg">Tersimpan</span>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
