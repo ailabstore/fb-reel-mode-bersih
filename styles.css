@@ -1,0 +1,44 @@
+/* Facebook Mode Bersih - CSS Rules */
+
+/* Class helper applied by content.js */
+.fb-clean-hidden,
+.fb-clean-video-overlay-hidden {
+  display: none !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Sembunyikan Stories */
+html.fb-clean-enabled.fb-clean-stories [aria-label="Stories"],
+html.fb-clean-enabled.fb-clean-stories [aria-label="Cerita"],
+html.fb-clean-enabled.fb-clean-stories [data-pagelet="Stories"] {
+  display: none !important;
+}
+
+/* Sembunyikan Reels di navigasi & widget */
+html.fb-clean-enabled.fb-clean-reels a[href^="/reel"],
+html.fb-clean-enabled.fb-clean-reels a[href*="facebook.com/reel"],
+html.fb-clean-enabled.fb-clean-reels [aria-label="Reels"],
+html.fb-clean-enabled.fb-clean-reels [data-pagelet="Reels"] {
+  display: none !important;
+}
+
+/* Sembunyikan Sidebar Kanan (Iklan & Kontak) */
+html.fb-clean-enabled.fb-clean-right-sidebar [role="complementary"] {
+  display: none !important;
+}
+
+/* Sembunyikan Sidebar Kiri (Menu Navigasi Samping) */
+html.fb-clean-enabled.fb-clean-left-sidebar [role="navigation"][aria-label="Shortcuts"],
+html.fb-clean-enabled.fb-clean-left-sidebar [role="navigation"][aria-label="Pintasan"],
+html.fb-clean-enabled.fb-clean-left-sidebar [data-pagelet="LeftRail"] {
+  display: none !important;
+}
+
+/* Mode Fokus: Feed di tengah layar */
+html.fb-clean-enabled.fb-clean-center-feed [role="main"] {
+  margin-left: auto !important;
+  margin-right: auto !important;
+  max-width: 680px !important;
+  width: 100% !important;
+}
