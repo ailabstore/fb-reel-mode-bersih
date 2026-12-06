@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Facebook Mode Bersih",
+  "version": "1.1.0",
+  "description": "Bersihkan tampilan Facebook dari iklan bersponsor, Reels, Stories, saran teman, sidebar pengganggu, serta mode video bersih tanpa overlay.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://www.facebook.com/*",
+    "https://web.facebook.com/*"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Facebook Mode Bersih",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.facebook.com/*",
+        "https://web.facebook.com/*"
+      ],
+      "css": ["styles.css"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
