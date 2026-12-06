@@ -1,0 +1,14 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Chrome Extension packaging
+*.pem
+*.crx
+*.zip
+
+# Dependencies
+node_modules/
